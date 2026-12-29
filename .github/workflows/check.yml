@@ -25,5 +25,10 @@ jobs:
         shell: bash
         run: |
           for version in $(cat artoo-versions.txt); do
+            # A version written ahead of its release has no SDK to check against yet.
+            if ! curl -fsIL -o /dev/null "https://github.com/Thernal/artoo/releases/tag/release/v$version"; then
+              echo "::notice::Artoo $version is not released yet: not checked against it"
+              continue
+            fi
             sh scripts/check.sh "$version" "${{ matrix.target }}"
           done
