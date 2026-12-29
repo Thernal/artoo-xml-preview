@@ -1,0 +1,17 @@
+# Android's vector drawables seen as pictures in Artoo, where their XML is.
+[package]
+name = "artoo-xml-preview"
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+repository = "https://github.com/Thernal/artoo-xml-preview"
+
+# A shared library Artoo loads. The SDK is no dependency here: `scripts/build.sh` gives it to rustc, as std is given.
+[lib]
+crate-type = ["dylib"]
+
+[dependencies]
+# Reads the XML: a small, read-only tree, no entities from outside the file.
+roxmltree = "0.20"
+
+[workspace]
