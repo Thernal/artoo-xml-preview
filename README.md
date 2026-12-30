@@ -22,8 +22,8 @@ It reads files alone: nothing is sent anywhere, and nothing is kept.
 
 ## Install
 
-Settings → Plugins → Local → Add… this folder, after `sh scripts/build.sh release`. It needs macOS or Linux and the first
-Artoo after 2.4.0: a plugin's page in Code, and the switch from a picture to its XML, came with it.
+Settings → Plugins → Discover → XML preview → Install. It needs macOS or Linux and Artoo
+2.5.0 or later: a plugin's page in Code, and the switch from a picture to its XML, came with it.
 
 ## Building from source
 
