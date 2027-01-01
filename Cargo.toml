@@ -1,7 +1,7 @@
 # Android's vector drawables seen as pictures in Artoo, where their XML is.
 [package]
 name = "artoo-xml-preview"
-version = "0.1.0"
+version = "0.1.1"
 edition = "2024"
 license = "MIT"
 repository = "https://github.com/Thernal/artoo-xml-preview"
