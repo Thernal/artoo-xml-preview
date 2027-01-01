@@ -22,8 +22,8 @@ It reads files alone: nothing is sent anywhere, and nothing is kept.
 
 ## Install
 
-Settings → Plugins → Discover → XML preview → Install. It needs macOS or Linux and Artoo
-2.5.0 or later: a plugin's page in Code, and the switch from a picture to its XML, came with it.
+Settings → Plugins → Discover → XML preview → Install. It needs Artoo 2.5.0 or later, on macOS, Windows or
+Linux: a plugin's page in Code, and the switch from a picture to its XML, came with that version.
 
 ## Building from source
 
